@@ -1,5 +1,5 @@
 {% set name = "mpi4jax" %}
-{% set version = "0.9.1.post3" %}
+{% set version = "1.0.0" %}
 {% set mpi = mpi or "mpich" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: b6256e176708df32ffe1228ef1c70d489ef1bcd02c0e17ea5bdb2f6effe68b79
+  sha256: 288a9cd525b77f6883026becc6026b50a441bf300d54d6429ac691d2ddbc23cd
 
 build:
   number: 0
